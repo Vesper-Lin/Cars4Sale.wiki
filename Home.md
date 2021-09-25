@@ -4,9 +4,9 @@ Group project Wiki for COMP2100 (2020_S2) App - *Cars4Sale*
 
 ## Team structure and roles
 
-* Yuxuan Lin u6828533 - Tokenizer, Parser, Material Design, Code Development, Project Management
-* Xinxin Li u6750982 - Data Structures, Data Generation, Query Results
-* Tianxiang Zhang u6773547 - Visual Design, Android, Advanced Features
+* Yuxuan Lin u6828533@anu.edu.au - Tokenizer, Parser, Material Design, Code Development, Project Management
+* Xinxin Li u6750982@anu.edu.au - Data Structures, Data Generation, Query Results
+* Tianxiang Zhang u6773547@anu.edu.au - Visual Design, Android, Advanced Features
  
 ## App Overview
 
@@ -66,20 +66,20 @@ Categorical fields can search for more than one word. Words are separated by eit
 
 **Example Queries**
 
-* A perfectly correct query can be
-* "name=mini; price>500000; location=melbourne; year<2020".
-*
-* A partially correct query can be
-* "nMe=mini; pircCE>500000; lOc=melbourne; Ayaer<2020".
-* *MyTokenizer.java* can do pre-treatment to the above partially correct query.
-* Thus, the query above doesn't seem to be different with
-* "name=mini; price>500000; location=melbourne; year<2020"
-* from the perspective of the tokenizer.
-*
-* A wrong query can be empty, or missing elements, or in the wrong combination.
-* For instance, "", "name=", "=name mini".
-* The parser will throw An *IllegalArgumentException* for the wrong queries above.
-* Toast message will be displayed if the user enters a wrong query.
+> A perfectly correct query can be
+> "name=mini; price>500000; location=melbourne; year<2020".
+>
+> A partially correct query can be
+> "nMe=mini; pircCE>500000; lOc=melbourne; Ayaer<2020".
+> MyTokenizer.java can do pre-treatment to the above partially correct query.
+> Thus, the query above doesn't seem to be different with
+> "name=mini; price>500000; location=melbourne; year<2020"
+> from the perspective of the tokenizer.
+>
+> A wrong query can be empty, or missing elements, or in the wrong combination.
+> For instance, "", "name=", "=name mini".
+> The parser will throw An IllegalArgumentException for the wrong queries above.
+> Toast message will be displayed if the user enters a wrong query.
 
 **Production Rules**
 
